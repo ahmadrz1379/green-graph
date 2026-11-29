@@ -10,8 +10,8 @@
 - 🌾 Focus: Even drizzle turns into green momentum.
 - 📈 Current streak: 71 days
 - 🌍 Total green days: 71
-- ⚡ Energy: 94%
-- 🧠 Latest move: watered the repo
+- ⚡ Energy: 76%
+- 🧠 Latest move: sparked a tiny upgrade
 - 📅 Last 7 days: 🌧️ 11-23 • 🌙 11-24 • ✨ 11-25 • 🌼 11-26 • 🌞 11-27 • 🌿 11-28 • 🌧️ 11-29
 - ✨ Sparkline: ▇ ▇ ▇ ▇ ▇ ▇ ▇
 
