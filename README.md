@@ -6,14 +6,14 @@
 
 ## 🌱 Today’s growth report
 
-- 🌞 Mood: Sunrise Bloom
-- 🌾 Focus: Plant a fresh idea before the coffee cools.
-- 📈 Current streak: 75 days
-- 🌍 Total green days: 75
-- ⚡ Energy: 77%
-- 🧠 Latest move: trimmed a little friction
-- 📅 Last 7 days: 🌞 11-27 • 🌿 11-28 • 🌧️ 11-29 • 🌙 11-30 • ✨ 12-01 • 🌼 12-02 • 🌞 12-03
-- ✨ Sparkline: ▇ ▇ ▇ █ █ █ █
+- 🌿 Mood: Forest Glow
+- 🌾 Focus: Keep the streak growing with one tiny win.
+- 📈 Current streak: 76 days
+- 🌍 Total green days: 76
+- ⚡ Energy: 79%
+- 🧠 Latest move: kept the streak alive
+- 📅 Last 7 days: 🌿 11-28 • 🌧️ 11-29 • 🌙 11-30 • ✨ 12-01 • 🌼 12-02 • 🌞 12-03 • 🌿 12-04
+- ✨ Sparkline: ▇ ▇ █ █ █ █ ▆
 
 ## 🌼 Why this project is cool
 
@@ -29,4 +29,4 @@ The idea is simple: small daily actions compound into something beautiful.
 
 ## 📜 Last update
 
-The latest green check-in was recorded on 2026-12-03.
+The latest green check-in was recorded on 2026-12-04.
