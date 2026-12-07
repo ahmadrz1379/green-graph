@@ -10,8 +10,8 @@
 - 🌾 Focus: Build something delightful, then keep going.
 - 📈 Current streak: 79 days
 - 🌍 Total green days: 79
-- ⚡ Energy: 85%
-- 🧠 Latest move: watered the repo
+- ⚡ Energy: 84%
+- 🧠 Latest move: sparked a tiny upgrade
 - 📅 Last 7 days: ✨ 12-01 • 🌼 12-02 • 🌞 12-03 • 🌿 12-04 • 🌧️ 12-05 • 🌙 12-06 • ✨ 12-07
 - ✨ Sparkline: █ █ █ ▆ ▆ ▆ ▆
 
