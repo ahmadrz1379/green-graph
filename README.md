@@ -6,14 +6,14 @@
 
 ## 🌱 Today’s growth report
 
-- ✨ Mood: Aurora Energy
-- 🌾 Focus: Build something delightful, then keep going.
-- 📈 Current streak: 79 days
-- 🌍 Total green days: 79
-- ⚡ Energy: 84%
+- 🌼 Mood: Wildflower Rush
+- 🌾 Focus: Momentum is a habit, not a mood.
+- 📈 Current streak: 80 days
+- 🌍 Total green days: 80
+- ⚡ Energy: 77%
 - 🧠 Latest move: sparked a tiny upgrade
-- 📅 Last 7 days: ✨ 12-01 • 🌼 12-02 • 🌞 12-03 • 🌿 12-04 • 🌧️ 12-05 • 🌙 12-06 • ✨ 12-07
-- ✨ Sparkline: █ █ █ ▆ ▆ ▆ ▆
+- 📅 Last 7 days: 🌼 12-02 • 🌞 12-03 • 🌿 12-04 • 🌧️ 12-05 • 🌙 12-06 • ✨ 12-07 • 🌼 12-08
+- ✨ Sparkline: █ █ ▆ ▆ ▆ ▆ ▆
 
 ## 🌼 Why this project is cool
 
@@ -29,4 +29,4 @@ The idea is simple: small daily actions compound into something beautiful.
 
 ## 📜 Last update
 
-The latest green check-in was recorded on 2026-12-07.
+The latest green check-in was recorded on 2026-12-08.
