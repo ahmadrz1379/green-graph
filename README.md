@@ -10,8 +10,8 @@
 - 🌾 Focus: Ship a small improvement and rest beautifully.
 - 📈 Current streak: 90 days
 - 🌍 Total green days: 90
-- ⚡ Energy: 87%
-- 🧠 Latest move: fed the graph with optimism
+- ⚡ Energy: 74%
+- 🧠 Latest move: trimmed a little friction
 - 📅 Last 7 days: 🌙 12-12 • ✨ 12-13 • 🌼 12-14 • 🌞 12-15 • 🌿 12-16 • 🌧️ 12-17 • 🌙 12-18
 - ✨ Sparkline: ▇ ▇ ▇ ▇ ▇ ▇ ▇
 
