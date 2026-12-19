@@ -10,8 +10,8 @@
 - 🌾 Focus: Build something delightful, then keep going.
 - 📈 Current streak: 91 days
 - 🌍 Total green days: 91
-- ⚡ Energy: 89%
-- 🧠 Latest move: trimmed a little friction
+- ⚡ Energy: 75%
+- 🧠 Latest move: kept the streak alive
 - 📅 Last 7 days: ✨ 12-13 • 🌼 12-14 • 🌞 12-15 • 🌿 12-16 • 🌧️ 12-17 • 🌙 12-18 • ✨ 12-19
 - ✨ Sparkline: ▇ ▇ ▇ ▇ ▇ ▇ ▇
 
