@@ -6,13 +6,13 @@
 
 ## 🌱 Today’s growth report
 
-- 🌙 Mood: Moonlit Growth
-- 🌾 Focus: Ship a small improvement and rest beautifully.
-- 📈 Current streak: 90 days
-- 🌍 Total green days: 90
-- ⚡ Energy: 74%
+- ✨ Mood: Aurora Energy
+- 🌾 Focus: Build something delightful, then keep going.
+- 📈 Current streak: 91 days
+- 🌍 Total green days: 91
+- ⚡ Energy: 89%
 - 🧠 Latest move: trimmed a little friction
-- 📅 Last 7 days: 🌙 12-12 • ✨ 12-13 • 🌼 12-14 • 🌞 12-15 • 🌿 12-16 • 🌧️ 12-17 • 🌙 12-18
+- 📅 Last 7 days: ✨ 12-13 • 🌼 12-14 • 🌞 12-15 • 🌿 12-16 • 🌧️ 12-17 • 🌙 12-18 • ✨ 12-19
 - ✨ Sparkline: ▇ ▇ ▇ ▇ ▇ ▇ ▇
 
 ## 🌼 Why this project is cool
@@ -29,4 +29,4 @@ The idea is simple: small daily actions compound into something beautiful.
 
 ## 📜 Last update
 
-The latest green check-in was recorded on 2026-12-18.
+The latest green check-in was recorded on 2026-12-19.
