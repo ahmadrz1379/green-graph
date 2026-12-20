@@ -10,8 +10,8 @@
 - 🌾 Focus: Momentum is a habit, not a mood.
 - 📈 Current streak: 92 days
 - 🌍 Total green days: 92
-- ⚡ Energy: 91%
-- 🧠 Latest move: kept the streak alive
+- ⚡ Energy: 76%
+- 🧠 Latest move: made the project prettier
 - 📅 Last 7 days: 🌼 12-14 • 🌞 12-15 • 🌿 12-16 • 🌧️ 12-17 • 🌙 12-18 • ✨ 12-19 • 🌼 12-20
 - ✨ Sparkline: ▇ ▇ ▇ ▇ ▇ ▇ ▇
 
