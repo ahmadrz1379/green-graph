@@ -10,8 +10,8 @@
 - 🌾 Focus: Ship a small improvement and rest beautifully.
 - 📈 Current streak: 96 days
 - 🌍 Total green days: 96
-- ⚡ Energy: 99%
-- 🧠 Latest move: sparked a tiny upgrade
+- ⚡ Energy: 80%
+- 🧠 Latest move: planted a fresh commit
 - 📅 Last 7 days: 🌙 12-18 • ✨ 12-19 • 🌼 12-20 • 🌞 12-21 • 🌿 12-22 • 🌧️ 12-23 • 🌙 12-24
 - ✨ Sparkline: ▇ ▇ ▇ ▇ ▇ ▇ ▇
 
