@@ -10,8 +10,8 @@
 - 🌾 Focus: Plant a fresh idea before the coffee cools.
 - 📈 Current streak: 99 days
 - 🌍 Total green days: 99
-- ⚡ Energy: 100%
-- 🧠 Latest move: trimmed a little friction
+- ⚡ Energy: 83%
+- 🧠 Latest move: kept the streak alive
 - 📅 Last 7 days: 🌞 12-21 • 🌿 12-22 • 🌧️ 12-23 • 🌙 12-24 • ✨ 12-25 • 🌼 12-26 • 🌞 12-27
 - ✨ Sparkline: ▇ ▇ ▇ ▇ █ █ █
 
