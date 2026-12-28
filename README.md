@@ -10,8 +10,8 @@
 - 🌾 Focus: Keep the streak growing with one tiny win.
 - 📈 Current streak: 100 days
 - 🌍 Total green days: 100
-- ⚡ Energy: 72%
-- 🧠 Latest move: kept the streak alive
+- ⚡ Energy: 84%
+- 🧠 Latest move: made the project prettier
 - 📅 Last 7 days: 🌿 12-22 • 🌧️ 12-23 • 🌙 12-24 • ✨ 12-25 • 🌼 12-26 • 🌞 12-27 • 🌿 12-28
 - ✨ Sparkline: ▇ ▇ ▇ █ █ █ █
 
