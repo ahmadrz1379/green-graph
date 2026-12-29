@@ -10,8 +10,8 @@
 - 🌾 Focus: Even drizzle turns into green momentum.
 - 📈 Current streak: 101 days
 - 🌍 Total green days: 101
-- ⚡ Energy: 74%
-- 🧠 Latest move: made the project prettier
+- ⚡ Energy: 85%
+- 🧠 Latest move: added a little joy to the code
 - 📅 Last 7 days: 🌧️ 12-23 • 🌙 12-24 • ✨ 12-25 • 🌼 12-26 • 🌞 12-27 • 🌿 12-28 • 🌧️ 12-29
 - ✨ Sparkline: ▇ ▇ █ █ █ █ ▆
 
