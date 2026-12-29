@@ -6,14 +6,14 @@
 
 ## 🌱 Today’s growth report
 
-- 🌿 Mood: Forest Glow
-- 🌾 Focus: Keep the streak growing with one tiny win.
-- 📈 Current streak: 100 days
-- 🌍 Total green days: 100
-- ⚡ Energy: 84%
+- 🌧️ Mood: Rainy Spark
+- 🌾 Focus: Even drizzle turns into green momentum.
+- 📈 Current streak: 101 days
+- 🌍 Total green days: 101
+- ⚡ Energy: 74%
 - 🧠 Latest move: made the project prettier
-- 📅 Last 7 days: 🌿 12-22 • 🌧️ 12-23 • 🌙 12-24 • ✨ 12-25 • 🌼 12-26 • 🌞 12-27 • 🌿 12-28
-- ✨ Sparkline: ▇ ▇ ▇ █ █ █ █
+- 📅 Last 7 days: 🌧️ 12-23 • 🌙 12-24 • ✨ 12-25 • 🌼 12-26 • 🌞 12-27 • 🌿 12-28 • 🌧️ 12-29
+- ✨ Sparkline: ▇ ▇ █ █ █ █ ▆
 
 ## 🌼 Why this project is cool
 
@@ -29,4 +29,4 @@ The idea is simple: small daily actions compound into something beautiful.
 
 ## 📜 Last update
 
-The latest green check-in was recorded on 2026-12-28.
+The latest green check-in was recorded on 2026-12-29.
