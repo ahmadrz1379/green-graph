@@ -6,14 +6,14 @@
 
 ## 🌱 Today’s growth report
 
-- 🌧️ Mood: Rainy Spark
-- 🌾 Focus: Even drizzle turns into green momentum.
-- 📈 Current streak: 101 days
-- 🌍 Total green days: 101
-- ⚡ Energy: 85%
+- 🌙 Mood: Moonlit Growth
+- 🌾 Focus: Ship a small improvement and rest beautifully.
+- 📈 Current streak: 102 days
+- 🌍 Total green days: 102
+- ⚡ Energy: 76%
 - 🧠 Latest move: added a little joy to the code
-- 📅 Last 7 days: 🌧️ 12-23 • 🌙 12-24 • ✨ 12-25 • 🌼 12-26 • 🌞 12-27 • 🌿 12-28 • 🌧️ 12-29
-- ✨ Sparkline: ▇ ▇ █ █ █ █ ▆
+- 📅 Last 7 days: 🌙 12-24 • ✨ 12-25 • 🌼 12-26 • 🌞 12-27 • 🌿 12-28 • 🌧️ 12-29 • 🌙 12-30
+- ✨ Sparkline: ▇ █ █ █ █ ▆ ▆
 
 ## 🌼 Why this project is cool
 
@@ -29,4 +29,4 @@ The idea is simple: small daily actions compound into something beautiful.
 
 ## 📜 Last update
 
-The latest green check-in was recorded on 2026-12-29.
+The latest green check-in was recorded on 2026-12-30.
